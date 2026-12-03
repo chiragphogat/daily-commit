@@ -1,3 +1,3 @@
 # Learning Stats
-- Total days: 339
-- Last update: 2026-12-02
+- Total days: 340
+- Last update: 2026-12-03
